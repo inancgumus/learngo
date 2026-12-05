@@ -59,13 +59,13 @@ func main() {
 		return
 	}
 
-	min := guess
+	max := guess
 	if guess < guess2 {
-		min = guess2
+		max = guess2
 	}
 
 	for turn := 0; turn < maxTurns; turn++ {
-		n := rand.Intn(min) + 1
+		n := rand.Intn(max) + 1
 
 		if n == guess || n == guess2 {
 			fmt.Println("🎉  YOU WIN!")
