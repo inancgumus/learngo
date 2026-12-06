@@ -94,7 +94,7 @@ fmt.Printf("%08b = %d", 2, 2)
 
 > **1:** That's right. A byte can represent 0-255 different values. So, it's a great fit for representing English letters, and numbers.
 >
-> **2:** In practice, you can do it with a rune value. However, rune is 32-bits long and it can store almost every letter in existince. I'm asking for the optimal data type. Try again.
+> **2:** In practice, you can do it with a rune value. However, rune is 32-bits long and it can store almost every letter in existence. I'm asking for the optimal data type. Try again.
 >
 > **3:** That would be too large for only 255 different numbers.
 >
