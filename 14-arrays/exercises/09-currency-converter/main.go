@@ -19,7 +19,7 @@ package main
 //
 //   2. Create an array that contains the conversion ratios.
 //
-//      You should use keyed elements and the contants you've declared before.
+//      You should use keyed elements and the constants you've declared before.
 //
 //   3. Get the USD amount to be converted from the command line.
 //

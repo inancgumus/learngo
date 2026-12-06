@@ -29,7 +29,7 @@ words = append(words, words[len(words)+1:cap(words)]...)
 3. lucy is everywhere with diamonds *CORRECT*
 4. lucy is everywhere
 
-> **3:** line #2 overwrites the 2nd and 3rd elements. line #3 appends ["with" "diamonds"] after the ["lucy" "is" "everwhere"].
+> **3:** line #2 overwrites the 2nd and 3rd elements. line #3 appends ["with" "diamonds"] after the ["lucy" "is" "everywhere"].
 
 
 ## What are the length and capacity of the words slice?

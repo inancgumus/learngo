@@ -15,7 +15,7 @@ func main() {
 		"Hello"
 	*/
 
-	// It will say: "evaluted but not used"
+	// It will say: "evaluated but not used"
 	//
 	// Because:
 	// "Hello" literal returns a value but there isn't any
